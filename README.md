@@ -26,7 +26,7 @@ ChronoLog is a modern, efficient worktime tracking application built with **ASP.
 
 ## 🏗️ Technology Stack
 
-- **Backend**: ASP.NET Core 10 (.NET 10)
+- **Backend**: ASP.NET Core 11 (.NET 11)
 - **Frontend**: Blazor Server with Radzen UI Components
 - **Database**: MySQL 8 with Entity Framework Core
 - **Authentication**: Microsoft Entra ID (Azure AD) **or** Keycloak — via OpenID Connect
